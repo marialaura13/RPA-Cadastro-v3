@@ -1,0 +1,5 @@
+﻿node_modules/
+.env
+execucoes/
+
+[eE][mM][pP][lL][oO][yY][eE][eE][sS]*.xlsx
